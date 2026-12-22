@@ -1,18 +1,41 @@
-<h1 align="center">Hi 👋, I'm Utsav Sorathiya</h1>
-<h3 align="center">Pursuing MTech in Artificial Intelligence at IIT Kharagpur...</h3>
+# Utsav Sorathiya
 
-- 📫 How to reach me **utsavp145@gmail.com**
+**M.Tech in Artificial Intelligence · IIT Kharagpur | GATE CS AIR 665**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/utsav-sorathiya-8a9a58259" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="utsav sorathiya" height="30" width="40" /></a>
-<a href="https://kaggle.com/utsavsorathiya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="utsavsorathiya" height="30" width="40" /></a>
-<a href="https://instagram.com/utsav_sorathiya.iitkgp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="utsav_sorathiya665" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/utsavsorathiya" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="utsav_sorathiya" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/utsavp145" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="utsavp145" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/utsavp145" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="utsavp145" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/utsav_patel_45" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="utsav" height="30" width="40" /></a>
-</p>
+I am an AI graduate student interested in the mathematical foundations of machine learning, natural language processing and applied AI research. I enjoy implementing algorithms from first principles, designing experiments and understanding why models work — not just how to use them.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+[LinkedIn](https://www.linkedin.com/in/utsav-sorathiya-8a9a58259) · [Kaggle](https://www.kaggle.com/utsavsorathiya) · [Codeforces](https://codeforces.com/profile/utsavp145) · [LeetCode](https://leetcode.com/utsavp145) · [CodeChef](https://www.codechef.com/users/utsavsorathiya)
+
+## Education
+
+- **IIT Kharagpur** — M.Tech, Artificial Intelligence (2026–2028)
+- **Dharmsinh Desai University** — B.Tech, Information Technology (2022–2026)
+- **GATE Computer Science** — All India Rank 665
+
+## Selected projects
+
+| Project | Focus |
+| :--- | :--- |
+| [From CKY to Neural Grammar Induction](https://github.com/Utsav9025/From_CKY_to_Neural_Grammar_Induction) | NLP course team project comparing counted PCFGs, compound PCFGs and supervised neural grammars, with CKY parsing and shared Penn Treebank evaluation. |
+| [ML Algorithms from Scratch](https://github.com/Utsav9025/ml-algorithms-from-scratch) | NumPy implementations of decision trees, KNN, softmax regression and multinomial Naive Bayes, with scikit-learn comparisons. |
+| [Kaggle — Name That LLM](https://github.com/Utsav9025/kaggle-name-that-llm) | LLM attribution experiments using handcrafted features, character TF-IDF, neural models and ensemble approaches. |
+| [Data Engineering Fundamentals](https://github.com/Utsav9025/Data-Engineering-fundamentals) | Python implementations of data-processing fundamentals, including custom heap-based word-frequency analysis. |
+
+## Research interests
+
+- Mathematical machine learning: probability, statistics, optimization and linear algebra
+- Natural language processing, large language models and interpretability
+- Experimental evaluation, error analysis and reproducible ML
+- Computer vision and applied machine learning
+
+## Technical skills
+
+| Area | Tools & concepts |
+| :--- | :--- |
+| Programming | Python, C++ |
+| Machine learning | PyTorch, NumPy, pandas, scikit-learn |
+| Computer vision | OpenCV |
+| Foundations | Data structures, algorithms, probability, optimization |
+| Engineering | Git, Docker |
+
+Currently building my research and engineering portfolio through coursework, Kaggle competitions and competitive programming. Interested in AI/ML research and engineering internships for summer 2027.
